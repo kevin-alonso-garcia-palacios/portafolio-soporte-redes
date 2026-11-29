@@ -27,4 +27,12 @@ Antes del mantenimiento, el procesador estaba limitado por temperatura (Thermal 
 - **Aviso CMOS Reset (502) al encender:** este equipo no tiene pila CMOS aparte; al desconectar la batería se perdió la configuración del BIOS. Era un comportamiento esperado, no una falla.
 - **Ventiladores detenidos después del armado:** en reposo se apagan para ahorrar energía. Lo confirmé con carga: los dos arrancaron al subir la temperatura.
 
-## Qué
+## Qué mejoraría
+
+- Registrar la temperatura ambiente y la potencia del CPU **antes** de cualquier mantenimiento, para que la comparación sea válida.
+- Usar puntas de mejor calidad y tener un kit de tornillos M2 de repuesto.
+- Tomar las fotos de antes y después desde la misma posición.
+
+## Informe completo
+
+[Informe IT-2026-001 (PDF)](Informe-IT-2026-001-mantenimiento.pdf)
